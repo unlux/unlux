@@ -8,7 +8,7 @@ I'm Lakshay. I build AI products end to end at Skillion, mostly in TypeScript an
 
 Most of what I ship lives in private repos, so here is the short version.
 
-- [Reconexa](https://unlux.dev/projects/reconexa) reads insurer payment emails and reconciles clinic invoices in Cliniko and Xero. Two physiotherapy clinics run on it, and extraction accuracy went from 68% to 97.5%.
+- [Reconexa](https://unlux.dev/projects/reconexa) reads insurer and NDIS payment emails with AI and marks invoices paid in Cliniko and Xero. It's live with two physiotherapy clinics, where 98.3% of remittance invoices matched with no staff correction.
 - [skillionailabs.com](https://skillionailabs.com) has an AI diagnostic, a chatbot and Lara, a voice agent you can talk to on the web or by phone.
 - [SoundPrint](https://unlux.dev/projects/soundprint) turns your Spotify taste into generative art on the Internet Computer. It won first place at Hack the Block 2025 at LPU.
 
